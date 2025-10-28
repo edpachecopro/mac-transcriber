@@ -1,0 +1,6 @@
+{
+  "default_folder": "output",
+  "device_name": "System Input",
+  "whisper_model": "small",
+  "silence_timeout": 60
+}
